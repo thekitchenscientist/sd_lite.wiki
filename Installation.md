@@ -67,7 +67,7 @@ torch.cuda.is_available()
 
 - "python -m xformers.info" will tell you if it has been sucessful (the memory_efficient_attention will list as available):
 
-A matching Triton is not available, some optimizations will not be enabled.
+`A matching Triton is not available, some optimizations will not be enabled.
 Error caught was: No module named 'triton'
 xFormers 0.0.15+ea1048b.d20221221
 memory_efficient_attention.cutlassF:               available
@@ -84,7 +84,7 @@ is_functorch_available:                            False
 pytorch.version:                                   1.13.1+cu117
 pytorch.cuda:                                      available
 gpu.compute_capability:                            7.5
-gpu.name:                                          NVIDIA GeForce RTX 2060
+gpu.name:                                          NVIDIA GeForce RTX 2060`
 
 You now have a ~6GB folder containing all the prequisites for Stable Diffusion 2.1
 
@@ -92,7 +92,7 @@ You now have a ~6GB folder containing all the prequisites for Stable Diffusion 2
 - "git lfs install"
 - "git clone --branch fp16 https://huggingface.co/stabilityai/stable-diffusion-2-1-base"
 - Download LFS model files seperately (unet, VAE, text encoder) and put in the correct folders
-- Move the entire folder from the C:\user\<user name> to where you actually want to keep it.
+- Move the entire folder from the C:\Users\<user name> to where you actually want to keep it.
 
 24) Save the .ipynb from "https://github.com/qunash/stable-diffusion-2-gui" to c:\sd_lite
 25) Run cmd and paste in the following commands:
