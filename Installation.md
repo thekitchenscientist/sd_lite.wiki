@@ -6,7 +6,7 @@ These are the steps I took to get Stable diffusion 2.1 running at 4.6 it/s. I wa
 
 Commands to enter into the windows cmd tool are quoted with "" and should be entered without the quotes.
 
-1) Reset Windows 10 to its orginal state. The processor is not supported by Windows 11 due to lack of a TPM 2.0.
+1) Reset Windows 10 to its original state. The processor is not supported by Windows 11 due to lack of a TPM 2.0.
 2) Install git (https://gitforwindows.org/)
 3) Run cmd (as admin), enter "git config --system core.longpaths true" (to avoid a later error message)
 3) Install Visual Studio Community Edition with C++ tools (required to build xformers, https://visualstudio.microsoft.com/)
