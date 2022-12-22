@@ -67,10 +67,10 @@ torch.cuda.is_available()
 
 - "python -m xformers.info" will tell you if it has been sucessful (the memory_efficient_attention will list as available):
 
-`A matching Triton is not available, some optimizations will not be enabled.
+A matching Triton is not available, some optimizations will not be enabled.
 Error caught was: No module named 'triton'
 xFormers 0.0.15+ea1048b.d20221221
-memory_efficient_attention.cutlassF:               available
+`memory_efficient_attention.cutlassF:               available
 memory_efficient_attention.cutlassB:               available
 memory_efficient_attention.flshattF:               available
 memory_efficient_attention.flshattB:               available
