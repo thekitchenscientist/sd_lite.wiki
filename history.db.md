@@ -1,0 +1,1 @@
+One of the central features of the latent explorer is keeping track of where you've explored previously. This serves as a jumping off point, for re-running a session with different seeds and to record which pairs of images are compatible for a Latent Space Walk.
