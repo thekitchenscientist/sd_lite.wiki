@@ -1,0 +1,1 @@
+There are occasions where a GUI is unnecessary. Rather than adding more and more features to the GUI, a command line option can take some input configuration files and generate image triplets in bulk.
