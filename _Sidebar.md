@@ -5,4 +5,4 @@
 ***
 
  
-[config.py](https://github.com/thekitchenscientist/sd_lite/wiki/config.yaml)  
+[config.py](https://github.com/thekitchenscientist/sd_lite/wiki/config.py)  
