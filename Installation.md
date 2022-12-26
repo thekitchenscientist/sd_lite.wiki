@@ -35,7 +35,7 @@ tensor([[0.3380, 0.3845, 0.3217],
         [0.4675, 0.3947, 0.1426]])  
 Additionally, to check if your GPU driver and CUDA is enabled and accessible by PyTorch, run the following commands to return whether or not the CUDA driver is enabled:
 
-import torch
+import torch  
 torch.cuda.is_available()
 
 14) "pip install jupyterlab"
@@ -68,22 +68,22 @@ torch.cuda.is_available()
 - "python -m xformers.info" will tell you if it has been sucessful (the memory_efficient_attention will list as available):
 
 A matching Triton is not available, some optimizations will not be enabled.
-Error caught was: No module named 'triton'
-xFormers 0.0.15+ea1048b.d20221221
-`memory_efficient_attention.cutlassF:               available
-memory_efficient_attention.cutlassB:               available
-memory_efficient_attention.flshattF:               available
-memory_efficient_attention.flshattB:               available
-memory_efficient_attention.smallkF:                available
-memory_efficient_attention.smallkB:                available
-memory_efficient_attention.tritonflashattF:        unavailable
-memory_efficient_attention.tritonflashattB:        unavailable
-swiglu.fused.p.cpp:                                available
-is_triton_available:                               False
-is_functorch_available:                            False
-pytorch.version:                                   1.13.1+cu117
-pytorch.cuda:                                      available
-gpu.compute_capability:                            7.5
+Error caught was: No module named 'triton'  
+xFormers 0.0.15+ea1048b.d20221221  
+`memory_efficient_attention.cutlassF:               available  
+memory_efficient_attention.cutlassB:               available  
+memory_efficient_attention.flshattF:               available  
+memory_efficient_attention.flshattB:               available  
+memory_efficient_attention.smallkF:                available  
+memory_efficient_attention.smallkB:                available  
+memory_efficient_attention.tritonflashattF:        unavailable  
+memory_efficient_attention.tritonflashattB:        unavailable  
+swiglu.fused.p.cpp:                                available  
+is_triton_available:                               False  
+is_functorch_available:                            False  
+pytorch.version:                                   1.13.1+cu117  
+pytorch.cuda:                                      available  
+gpu.compute_capability:                            7.5  
 gpu.name:                                          NVIDIA GeForce RTX 2060`
 
 You now have a ~6GB folder containing all the prequisites for Stable Diffusion 2.1
