@@ -1,1 +1,0 @@
-This is a series of scripts which demonstrate the functionality of the Latent Exploration and can be used as test scripts to confirm the program is performing correctly after adding additional code.
