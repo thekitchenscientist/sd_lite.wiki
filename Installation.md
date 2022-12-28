@@ -38,7 +38,6 @@ Additionally, to check if your GPU driver and CUDA is enabled and accessible by 
 import torch  
 torch.cuda.is_available()
 
-14) "pip install jupyterlab"
 15) "pip install --upgrade git+https://github.com/huggingface/diffusers.git"
 16) "pip install --upgrade git+https://github.com/huggingface/transformers/"
 17) "pip install accelerate==0.12.0"
@@ -94,13 +93,13 @@ You now have a ~6GB folder containing all the prequisites for Stable Diffusion 2
 - Download LFS model files seperately (unet, VAE, text encoder) and put in the correct folders
 - Move the entire folder from the C:\Users\<user name> to where you actually want to keep it.
 
-24) Save the .ipynb from "https://github.com/qunash/stable-diffusion-2-gui" to c:\sd_lite
+24) Save the .py files from this repository to c:\sd_lite
 25) Run cmd and paste in the following commands:
 - "cd c:\sd_lite\scripts"
 - "activate"
 - "cd c:\sd_lite\"
-- "jupyter-lab"
+- "python C:\Users\stabl\Source\Repos\sd_lite\GUI.py"
 
-26) You can now browse for the notebook and run the 'app section' (if you managed to build xformers set "mem_eff_attn_enabled = True" on line 11). It might take 5 minutes to load the models into VRAM.
-27) I'm using the 512x512 model so on line 13 the model_id = 'stabilityai/stable-diffusion-2-1-base' or the folder you created in step 23 e.g. model_id = 'C:/Models/stable-diffusion-2-1-base'
+26) It might take 5 minutes to load the models into VRAM. (if you didn't manage to build xformers set "MEMORY_EFFICIENT_ATTENTION = False" in config.py. 
+27) I'm using the 512x512 model so MODEL_ID = 'stabilityai/stable-diffusion-2-1-base' or the folder you created in step 22 e.g. model_id = 'C:/Models/stable-diffusion-2-1-base'
 28) Visit the link created by Gradio and start prompting. The first run will be a bit slower, but once it's warmed up you will get the full speed available from your card.
