@@ -1,1 +1,1 @@
-This is the file containing the custom code required to diffuse and manipulate the images.
+This is the file containing the custom code required to diffuse and manipulate the images. These functions can be triggered via the Graphical User Interface (GUI.py) or via the command line (CLI.py). The CLI option is envisaged to be used for bulk image generation.
