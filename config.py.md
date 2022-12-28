@@ -1,11 +1,11 @@
-The default settings for running the Latent Exploration.
+The default settings for running the Latent Exploration. The idea is to abstract away all choices but the words used to summon forth images.
 
 SPLIT_ATTENTION= True   
 MEMORY_EFFICIENT_ATTENTION = True  
 MODEL_ID = 'stabilityai/stable-diffusion-2-1-base'  
 IMAGE_INPUT = '.\inputs'  
 IMAGE_OUTPUT = '.\outputs'
-IMAGE_FORMAT = '.PNG' # '.JPG'
+IMAGE_FORMAT = 'PNG' # 'JPG'
 IMAGE_SAMPLER = ''  
 IMAGE_WIDTH = 512   
 IMAGE_HEIGHT = 512    
