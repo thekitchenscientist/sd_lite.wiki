@@ -13,7 +13,7 @@
 
 
 ### [Analysis of public prompts](https://github.com/thekitchenscientist/sd_lite/wiki/analysis-intro)
-1. [Stable Diffusion beta prompts](https://github.com/thekitchenscientist/sd_lite/wiki/sd-beta)
+1. [Stable Diffusion 1.4 beta prompts](https://github.com/thekitchenscientist/sd_lite/wiki/sd-beta)
 1. [Top terms used in prompts](https://github.com/thekitchenscientist/sd_lite/wiki/top-n-terms)
 1. [Least and most typical prompts](https://github.com/thekitchenscientist/sd_lite/wiki/most-least-typical)
 1. [Analysis of public Discord prompts](https://github.com/thekitchenscientist/sd_lite/wiki/discord-community)
