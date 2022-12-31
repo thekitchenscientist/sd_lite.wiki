@@ -25,5 +25,5 @@ Each prompt in the corpus now had 400 columns indicating the presence of the mos
 
 To reduce the influence caused by near-identical prompts and close edits, k-means clustering (k=10,000) was used to thin the data. The prompt closest to the centre of each cluster was used as the representative example (Figure 5).
 
-_Figure 5 - 10,000 prompts. Red indicates the number 0 was present, crosses are prompts containing the 5 most common digital painting terms (artstation, artgerm, greg Rutkowski, artgerm and WLOP). These make up 50% of the 10,000 selected prompts._
+_Figure 4 - 10,000 prompts. Red indicates the number 0 was present, crosses are prompts containing the 5 most common digital painting terms (artstation, artgerm, greg Rutkowski, artgerm and WLOP). These make up 50% of the 10,000 selected prompts._
 ![image7](https://user-images.githubusercontent.com/10332829/210153725-ada2e87f-c9dd-4381-98d7-fe5c93e56724.png)
