@@ -10,12 +10,12 @@ _Figure 2 - Most popular words and phrases in the corpus._
 ![image2](https://user-images.githubusercontent.com/10332829/210153646-f5566ead-558f-42ed-8a1d-4f47fdf6bbeb.png)
 ![image3](https://user-images.githubusercontent.com/10332829/210153647-eb0a867f-684b-4866-ab22-0e062544f97a.png)
 
-The image generation of this prompts occurred in public so others could see what you typed and the resultant image. Early on it was identified that naming certain artists (such as Greg Rutkowski or Alphonse Mucha) gave a very high probability of a more coherent image. This has led this dataset to be very biased towards a very limited subset of the possible terms that give coherent images.
+The image generation from these prompts occurred in public. Early on it was identified that naming certain artists (such as Greg Rutkowski or Alphonse Mucha) gave a very high probability of a coherent image. This has led this dataset to be very biased towards a very limited subset of the possible terms that give coherent images.  
 As a tool for helping people to write better prompts, GPT-2 text models have been trained on a random selection of 80,000 prompts from this corpus. Given a starting suggestion it tries to autocomplete the prompt. This analysis demonstrates such a tool is likely to have limited usefulness due to the heavy bias present in the raw dataset. 
 
 ### Python Natural Language Tool Kit (nltk)
-To further understand the prompt, they were processed using the natural language tool kit. This identifies the type of words (verb, noun, adjective, etc) used to compose the prompt. Figure 3 compares the frequency of the word use against typical written language. There is some evidence the prompts in this corpus contain a greater proportion of nouns and adjectives.
-The number of each nltk word type was tabulated for each prompt and analysed using Principal component analysis (PCA). Carrying out an outlier analysis the Hotellings T2 measure could be used to identify those prompts that that were the most unusually grammatically (Appendix 5).
+To further understand the prompt, they were processed using the natural language tool kit. This identifies the type of words (verb, noun, adjective, etc) used to compose the prompt. Figure 3 compares the frequency of the word use against typical written language. There is some evidence the prompts in this corpus contain a greater proportion of nouns and adjectives.  
+The number of each nltk word type was tabulated for each prompt and analysed using Principal component analysis (PCA). [Carrying out an outlier analysis the Hotellings T2 measure could be used to identify those prompts that that were the most unusually grammatically](https://github.com/thekitchenscientist/sd_lite/wiki/most-least-typical).
 
 _Figure 3 - Grey dots are expected frequency from Longman Grammar of Spoken and Written English for written academic text._
 ![image5](https://user-images.githubusercontent.com/10332829/210153756-fe1b673f-d57f-44c8-acaf-90f41529f9b2.png)
@@ -23,7 +23,7 @@ _Figure 3 - Grey dots are expected frequency from Longman Grammar of Spoken and 
 ### Combined Text Explorer and nltk
 Each prompt in the corpus now had 400 columns indicating the presence of the most common terms and 21 columns containing the number of terms of each nltk type. The results of PCA analysis can be seen in Figure 4. Prompts in the lower right quadrent are associated with terms related to digital painting such as artstation, artgerm, greg Rutkowski, artgerm and WLOP. Combined they account for over one third of the corpus (360,435 prompts).  
 
-To reduce the influence caused by near-identical prompts and close edits, k-means clustering (k=10,000) was used to thin the data. The prompt closest to the centre of each cluster was used as the representative example (Figure 5).
+To reduce the influence caused by near-identical prompts and close edits, k-means clustering (k=10,000) was used to thin the data. The prompt closest to the centre of each cluster was used as the representative example (Figure 4).
 
 _Figure 4 - 10,000 prompts. Red indicates the number 0 was present, crosses are prompts containing the 5 most common digital painting terms (artstation, artgerm, greg Rutkowski, artgerm and WLOP). These make up 50% of the 10,000 selected prompts._
 ![image7](https://user-images.githubusercontent.com/10332829/210153725-ada2e87f-c9dd-4381-98d7-fe5c93e56724.png)
