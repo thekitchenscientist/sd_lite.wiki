@@ -5,7 +5,7 @@ An [image aesthetics ranking algorithm](https://github.com/crowsonkb/simulacra-a
 
 Since the public release of Stable Diffusion, thousands of image pair captions have been available to view on public discord servers, Reddit.com and various image generation services. I collected 1000 images from each of the communities below (where available) and ran them through the [Simulacra Aesthetic Model](https://github.com/crowsonkb/simulacra-aesthetic-models). The images from all the locations were combined and randomised before assessing the aesthetics in groups of 1000 images. Good refers to a score greater than 6.5 whilst bad was a score less than 4.5.
 
-The Midjourney V4 channel was used as the benchmark for comparison against.
+The Midjourney V4 channel was used to set the benchmark for comparison.
 
 
 
