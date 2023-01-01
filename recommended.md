@@ -15,7 +15,7 @@ More steps with higher CFG to avoid overbaking, avoid too many steps with low CF
 
 Delay inclusion of the end of the prompts containing artist names/styles until after step 2-4 (of 20), so that the composition is based on the prompt content not the styling.
 
-**References:**
+**References:**  
 https://www.reddit.com/r/StableDiffusion/comments/yc4r43/helpful_xy_plots_i_created_to_visualize_parameter/
 https://www.reddit.com/r/StableDiffusion/comments/xpup4j/xy_samplers_and_steps_faces_objects_landscape/
 https://www.reddit.com/r/StableDiffusion/comments/yqs7pz/xy_plot_of_sampler_and_cfg_scale_for_my_quilling/
