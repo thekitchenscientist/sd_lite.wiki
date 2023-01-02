@@ -1,3 +1,5 @@
+This page covers the feature options for SD Lite. It will give you a good idea of what the project priorities are, and what code is actively being worked on. 
+
 ## Completed  
 Get SD 2.1 running with minimum dependencies on 7 year old CPU with 8GB RAM (RTX 2060 6GB VRAM)   
 Minimalist GUI (prompt box, anti-prompt box and returned images only)  
