@@ -21,6 +21,8 @@ Delay inclusion of the end of the prompts containing artist names/styles until a
 
 SD 2.1 requires customising the negative prompt to match the art style rather than using a generic one for all images.
 
+Artistic styles ned less steps than photographic before they start looking overbaked.
+
 **References:**  
 https://www.reddit.com/r/StableDiffusion/comments/yc4r43/helpful_xy_plots_i_created_to_visualize_parameter/
 https://www.reddit.com/r/StableDiffusion/comments/xpup4j/xy_samplers_and_steps_faces_objects_landscape/
