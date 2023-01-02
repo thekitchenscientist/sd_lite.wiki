@@ -1,3 +1,5 @@
+Image2Image is the real feature of SD that gives the best results. Text2Image is useful to generate new ideas, but can require 100's of generations to give enough usable parts to composite.
+
 Euler: CFG 7-9 25 Steps
 
 DDIM, Euler, LMS, Heun, DPM2, LMS Karras, DMP2 Karras, LMS Larras, DPM++ 2M, DPM++ 2M Karras: 15-20 steps all resolve same result, sometimes needs 60 steps (CFG 12)
