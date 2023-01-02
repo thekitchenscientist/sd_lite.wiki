@@ -1,4 +1,6 @@
-Image2Image is the real feature of SD that gives the best results. Text2Image is useful to generate new ideas, but can require 100's of generations to give enough usable parts to composite.
+Image2Image is the real feature of SD that gives the best results. Text2Image is useful to generate new ideas, but can require 100's of generations to give enough usable parts to composite.  by artist FIRST LAST gives better results than just by FIRST LAST.
+
+DDIM (general purpose): 10 steps to see what the seed will give. Euler A (faces): 16 steps to see what the seed will give.
 
 Euler: CFG 7-9 25 Steps
 
