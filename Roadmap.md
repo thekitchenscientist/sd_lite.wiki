@@ -26,6 +26,7 @@ Latent Walk
 Embeddings support  
 Live count of Tokens used in prompt  
 Prompt word sweeping ($age $gender $occupation $ethnicity $style)  
+Noising/image variants
 
 ## Future Opportunities
 Low VRAM settings  
@@ -45,9 +46,11 @@ LORA (if the quality improves enough)
 
 
 ## Discounted
+BLIP/Image interrogation (doesn't work as well as people think)
 NSFW image creation capability (trying to minimise bias)  
 Face Fixing GANs (too many dependencies)  
 Upscaling RealESRGAN (too many dependencies)  
+Aesthetic ranking (too many dependencies)  
 Dreambooth (too high VRAM requirements)
 Hypernetworks  
 CLIP guidance (too slow)
