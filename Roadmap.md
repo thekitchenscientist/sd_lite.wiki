@@ -49,4 +49,6 @@ NSFW image creation capability (trying to minimise bias)
 Face Fixing GANs (too many dependencies)  
 Upscaling RealESRGAN (too many dependencies)  
 Dreambooth (too high VRAM requirements)
+Hypernetworks  
 CLIP guidance (too slow)
+Extending accepted token count beyond 75  
