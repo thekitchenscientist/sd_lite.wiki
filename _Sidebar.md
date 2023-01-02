@@ -1,5 +1,6 @@
 ### [Home](https://github.com/thekitchenscientist/sd_lite/wiki)  
 ### [Installation](https://github.com/thekitchenscientist/sd_lite/wiki/Installation)  
+### [Roadmap](https://github.com/thekitchenscientist/sd_lite/wiki/Roadmap)  
 ### [Project-Structure](https://github.com/thekitchenscientist/sd_lite/wiki/Project-Structure)   
  
 1. [config.py](https://github.com/thekitchenscientist/sd_lite/wiki/config.py)  
