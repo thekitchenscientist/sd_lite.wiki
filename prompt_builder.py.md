@@ -2,6 +2,9 @@ The key success of the Latent Explorer will be if it can encourage users to go b
 
 A typical prompt describes a subject, adds some additional details about the image composition and finishes with styling options.
 
+### Categories of image
+portraits, landscapes, buildings, interiors, animals
+
 ### Subjects
 Animals, actor/actress, pop culture, celebrities, politicians, musicians or movie/TV/literature characters.
 
