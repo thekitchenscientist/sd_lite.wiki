@@ -4,7 +4,7 @@ I was given an old PC from 2015 equipped with an A10-7870K (3.9GHz, 4 threads) a
 
 These are the steps I took to get Stable diffusion 2.1 running at 4.6 it/s. I was unable to get most of the pre-built community GUI to work due to the high RAM requirements. The only one that was close was NMKD on the low-VRAM mode but that had a 20 minute warm-up and took 52/s per image!
 
-Commands to enter into the windows cmd tool are quoted with "" and should be entered without the quotes.
+Commands to enter into the windows cmd tool are quoted with "" and should be entered without the quotes. If you already have a python venv capable of running SD 2.1 with gradio you can skip straight to step 23 (In step 25 specify the scripts folder of the already installed venv).
 
 1) Reset Windows 10 to its original state. The processor is not supported by Windows 11 due to lack of a TPM 2.0.
 2) Install git (https://gitforwindows.org/)
