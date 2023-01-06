@@ -1,6 +1,6 @@
 **Setting up Stable Diffusion 2.1 with the minimum dependancies**
 
-I was given an old PC from 2015 equipped with an A10-7870K (3.9GHz, 4 threads) and 8 GB RAM. The GA-F2A78M-HD2 motherboard is compatible with newer NVIDIA cards, so I added a second hand RTX 2060 (6GB VRAM) and upgraded the PSU to a 600W model.
+I was given an old PC from 2015 equipped with an A10-7870K (3.9GHz, 4 threads) and 8 GB RAM. The GA-F2A78M-HD2 motherboard is compatible with newer NVIDIA cards, so I added a second hand RTX 2060 (6GB VRAM) and upgraded the PSU to a 600W model. I later upgraded the RAM to 16 GB which made a big difference to model load times.
 
 These are the steps I took to get Stable diffusion 2.1 running at 4.6 it/s. I was unable to get most of the pre-built community GUI to work due to the high RAM requirements. The only one that was close was NMKD on the low-VRAM mode but that had a 20 minute warm-up and took 52/s per image!
 
@@ -94,12 +94,14 @@ You now have a ~6GB folder containing all the prequisites for Stable Diffusion 2
 - Move the entire folder from the C:\Users\<user name> to where you actually want to keep it.
 
 24) Save the .py files from this repository to c:\sd_lite
-25) Run cmd and paste in the following commands:
+25) If you didn't manage to build xformers set "MEMORY_EFFICIENT_ATTENTION = False" in config.py.
+26) Run cmd and paste in the following commands:
 - "cd c:\sd_lite\scripts"
 - "activate"
 - "cd c:\sd_lite\"
 - "python C:\Users\stabl\Source\Repos\sd_lite\GUI.py"
 
-26) It might take 5 minutes to load the models into VRAM. (if you didn't manage to build xformers set "MEMORY_EFFICIENT_ATTENTION = False" in config.py. 
 27) I'm using the 512x512 model so MODEL_ID = 'stabilityai/stable-diffusion-2-1-base' or the folder you created in step 22 e.g. model_id = 'C:/Models/stable-diffusion-2-1-base'
-28) Visit the link created by Gradio and start prompting. The first run will be a bit slower, but once it's warmed up you will get the full speed available from your card.
+28) Visit the link created by Gradio and start prompting. The first run will fail whilst the model loads, the second will be a bit slower but once it's warmed up you will get the full speed available from your card.  
+
+_Note: With only 8 GB RAM I was unable to have anything else open before launching stable diffusion and it took 5 minutes to load a model into VRAM. Also per session you will have to choose between explore and sketch, there will not be enough system RAM to load more than one model._
