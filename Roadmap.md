@@ -3,7 +3,7 @@ This page covers the feature options for SD Lite. It will give you a good idea o
 ## Completed  
 Get SD 2.1 running with minimum dependencies on 7 year old CPU with 8GB RAM (RTX 2060 6GB VRAM)   
 Minimalist GUI (prompt box, anti-prompt box and returned images only)  
-Bracketing of steps and CFG  
+Bracketing of strength, steps and CFG  
 Command Line Option to parse a text file with optional configuration choice  
 Save image generation setting to PNG file  
 Choice of Denoising Schedulers  
@@ -11,41 +11,52 @@ SQL lite database of prompt history
 Image to Image  
 Depth to Image 
 Safer Images (arXiv 2211.05105)  
+Blank single colour PNG files to use as a canvas for sketch
 
 ## In Development  
-Library of public prompts   
-Output second image for each prompt at half the chosen step count  
-Prompt builder based on data analysis of image aesthetics  
-Development documentation  
+Library of public prompts converted to wildcard format (>250,000)  
+Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
 
-## Planned  
-Delay application of styling part of prompt  
-Match Scheduler and anti-prompts to image style (e.g. Euler A for photographic)  
-Better X-Y plots that maximise exploration of potential 113+ billion variants for each prompt   
-Stable Artist (arXiv 2212.06013)  
-Latent Walk  
+## Fixes/Improvements/Considerations
+Save date of prompt to database (date->string & string->date functions)
+Live count of Tokens used in prompt
+CLI support for img2img and depth2img (Image URL || prompt | anti-prompt per line in text file)
+Setting Tab to allow editing of config.py via GUI? (although it goes against my simple principle)
+Easy way to trigger single seed per session without editing config.py?
+Editable tables in History?
+
+## Planned/Desired  
+Delay application of styling part of prompt/anti-prompt (until after n_step*0.1+1), to allow composition to form without being confused by styling text  
+Morph - Latent Walk in 5 steps between two images  
+Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
 Embeddings support  
-Live count of Tokens used in prompt  
+Better X-Y plots that maximise exploration of potential 113+ billion variants for each prompt   
 Prompt word sweeping ($age $gender $occupation $ethnicity $style)  
-Noising/image variants
+Noising/image variants  
+Replay session prompts with different base settings (seed, scale, strength, offset, sampler)
 
 ## Future Opportunities
-Low VRAM settings  
-4x Upscaler  
+Hybrid - Multiple simultaneous prompts  
+Edit - Inpainting  
 Aesthetic gradients  
-Multiple simultaneous prompts
-OpenAI Whisper for Speech2Image (improved accessibility)
+OpenAI Whisper for Speech2Image (improved accessibility)  
+Low VRAM settings  
 Seamless textures  
-Inpainting  
-txt2mask/CLIP masking  
+4x Upscaler  
+Match Scheduler and anti-prompts to image style (e.g. Euler A for photographic)  
 Renormalisation (reduce chance of overbaking images)  
 Prompt simplifier  
-Weighting of words in prompt  
-LORA (if the quality improves enough)
-
+LEAP TI  
+LEAP LORA (if the quality/speed improves enough)   
+txt2mask/CLIP masking  
+256x256 SD2.1 model with lazy upscale for faster ideation/exploration
+Funhouse - flip/mirror/transform latents at 25-75% of way through denoising for strange effects
+On load show 5 different images generated via randomly chosen gradient aesthetics, prompt methods, and subjects from a person interest list
+Navigate/show the images in a graph format to see the relationships. 
 
 ## Discounted
-BLIP/Image interrogation (doesn't work as well as people think)
+Weighting of words in prompt (doesn't make for simple prompts)
+BLIP/Image interrogation (doesn't work as well as people think) - use GIT by Microsoft
 NSFW image creation capability (trying to minimise bias)  
 Face Fixing GANs (too many dependencies)  
 Upscaling RealESRGAN (too many dependencies)  
