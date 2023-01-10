@@ -16,6 +16,7 @@ Blank single colour PNG files to use as a canvas for sketch
 ## In Development  
 Library of public prompts converted to wildcard format (>250,000)  
 Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
+Apply Safe Latent Diffusion to img2img and depth2img pipes  
 
 ## Fixes/Improvements/Considerations
 Save date of prompt to database (date->string & string->date functions)
