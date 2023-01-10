@@ -19,12 +19,12 @@ Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSF
 Apply Safe Latent Diffusion to img2img and depth2img pipes  
 
 ## Fixes/Improvements/Considerations
-Save date of prompt to database (date->string & string->date functions)
-Live count of Tokens used in prompt
-CLI support for img2img and depth2img (Image URL || prompt | anti-prompt per line in text file)
-Setting Tab to allow editing of config.py via GUI? (although it goes against my simple principle)
-Easy way to trigger single seed per session without editing config.py?
-Editable tables in History?
+Save date of prompt to database (date->string & string->date functions)  
+Live count of Tokens used in prompt  
+CLI support for img2img and depth2img (Image URL || prompt | anti-prompt per line in text file)  
+Setting Tab to allow editing of config.py via GUI? (although it goes against my simple principle)  
+Easy way to trigger single seed per session without editing config.py?  
+Editable tables in History?  
 
 ## Planned/Desired  
 Delay application of styling part of prompt/anti-prompt (until after n_step*0.1+1), to allow composition to form without being confused by styling text  
