@@ -3,7 +3,7 @@ This is the file containing the custom code required to diffuse and manipulate t
 generate config hash  
 create DB connection  
 create table  
-add data to table
+add data to table  
 read data from table
 
 set memory optimisations  
