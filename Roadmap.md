@@ -12,6 +12,8 @@ Image to Image
 Depth to Image 
 Safer Images (arXiv 2211.05105)  
 Blank single colour PNG files to use as a canvas for sketch
+Delay application of styling part of prompt (until after n_step*0.15), to allow composition to form without being confused by styling text (artists behave as in SD 1.5 with this approach)
+Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore).
 
 ## In Development  
 Library of public prompts converted to wildcard format (>250,000)  
@@ -27,24 +29,22 @@ Easy way to trigger single seed per session without editing config.py?
 Editable tables in History?  
 
 ## Planned/Desired  
-Delay application of styling part of prompt/anti-prompt (until after n_step*0.1+1), to allow composition to form without being confused by styling text  
 Morph - Latent Walk in 5 steps between two images  
 Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
 Embeddings support  
 Better X-Y plots that maximise exploration of potential 113+ billion variants for each prompt   
 Prompt word sweeping ($age $gender $occupation $ethnicity $style)  
-Noising/image variants  
 Replay session prompts with different base settings (seed, scale, strength, offset, sampler)
 
 ## Future Opportunities
-Hybrid - Multiple simultaneous prompts  
+Hybrid - Multiple simultaneous prompts or only applied to part of the image
 Edit - Inpainting  
 Aesthetic gradients  
 OpenAI Whisper for Speech2Image (improved accessibility)  
 Low VRAM settings  
 Seamless textures  
 4x Upscaler  
-Match Scheduler and anti-prompts to image style (e.g. Euler A for photographic)  
+Match Scheduler and anti-prompts to image style (e.g. Euler A for artistic, Karras 2M++ SDE for photographic)  
 Renormalisation (reduce chance of overbaking images)  
 Prompt simplifier  
 LEAP TI  
@@ -57,7 +57,7 @@ Navigate/show the images in a graph format to see the relationships.
 
 ## Discounted
 Weighting of words in prompt (doesn't make for simple prompts)
-BLIP/Image interrogation (doesn't work as well as people think) - use GIT by Microsoft
+BLIP/Image interrogation (doesn't work as well as people think) - use GIT by Microsoft?
 NSFW image creation capability (trying to minimise bias)  
 Face Fixing GANs (too many dependencies)  
 Upscaling RealESRGAN (too many dependencies)  
