@@ -13,17 +13,19 @@ Depth to Image
 Safer Images (arXiv 2211.05105)  
 Blank single colour PNG files to use as a canvas for sketch
 Delay application of styling part of prompt (until after n_step*0.15), to allow composition to form without being confused by styling text (artists behave as in SD 1.5 with this approach)
-Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore).
+Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore). 
+Funhouse - flip/rotate latents at 25-75% of way through denoising for strange effects   
+Applied Safe Latent Diffusion to img2img pipe  
 
 ## In Development  
 Library of public prompts converted to wildcard format (>250,000)  
 Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
-Apply Safe Latent Diffusion to img2img and depth2img pipes  
+Apply Safe Latent Diffusion to depth2img pipe  
 
 ## Fixes/Improvements/Considerations
 Save date of prompt to database (date->string & string->date functions)  
 Live count of Tokens used in prompt  
-CLI support for img2img and depth2img (Image URL || prompt | anti-prompt per line in text file)  
+CLI support for img2img and depth2img (Image URL | prompt | anti-prompt per line in text file)  
 Setting Tab to allow editing of config.py via GUI? (although it goes against my simple principle)  
 Easy way to trigger single seed per session without editing config.py?  
 Editable tables in History?  
@@ -51,7 +53,6 @@ LEAP TI
 LEAP LORA (if the quality/speed improves enough)   
 txt2mask/CLIP masking  
 256x256 SD2.1 model with lazy upscale for faster ideation/exploration
-Funhouse - flip/mirror/transform latents at 25-75% of way through denoising for strange effects
 On load show 5 different images generated via randomly chosen gradient aesthetics, prompt methods, and subjects from a person interest list
 Navigate/show the images in a graph format to see the relationships. 
 
