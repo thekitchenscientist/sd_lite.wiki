@@ -16,22 +16,23 @@ Delay application of styling part of prompt (until after n_step*0.15), to allow 
 Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore). 
 Funhouse - flip/rotate latents at 25-75% of way through denoising for strange effects   
 Applied Safe Latent Diffusion to img2img pipe  
+Morph - Latent Walk in 5-60 steps between two prompts (DDIM only)  
 
 ## In Development  
 Library of public prompts converted to wildcard format (>250,000)  
 Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
-Apply Safe Latent Diffusion to depth2img pipe  
+Apply Safe Latent Diffusion to depth2img pipe (having issues with how the depth mask alters the latents)  
 
 ## Fixes/Improvements/Considerations
 Save date of prompt to database (date->string & string->date functions)  
 Live count of Tokens used in prompt  
 CLI support for img2img and depth2img (Image URL | prompt | anti-prompt per line in text file)  
-Setting Tab to allow editing of config.py via GUI? (although it goes against my simple principle)  
+Setting Tab to allow editing of config.py via GUI? (although it goes against the simple principle)  
 Easy way to trigger single seed per session without editing config.py?  
 Editable tables in History?  
+Better VRAM model management - currently moves previously loaded models to CPU but could run out of RAM.  
 
 ## Planned/Desired  
-Morph - Latent Walk in 5 steps between two images  
 Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
 Embeddings support  
 Better X-Y plots that maximise exploration of potential 113+ billion variants for each prompt   
