@@ -13,7 +13,7 @@ Depth to Image
 Safer Images (arXiv 2211.05105)  
 Blank single colour PNG files to use as a canvas for sketch
 Delay application of styling part of prompt (until after n_step*0.15), to allow composition to form without being confused by styling text (artists behave as in SD 1.5 with this approach)
-Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore). 
+Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore).   
 Funhouse - flip/rotate latents at 25-75% of way through denoising for strange effects   
 Applied Safe Latent Diffusion to img2img pipe  
 Morph - Latent Walk in 5-60 steps between two prompts (DDIM only)  
