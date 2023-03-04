@@ -2,7 +2,9 @@
 
 The Microsoft image creator in Bing and Designer has 35 example prompts which are listed at the end. They were chosen to illustrate this example as they were both simple and diverse. Each prompt was split into two parts describing what to create and how to style it. The images were generated with different levels of delay in introducing the styling part relative to the number of steps (0%, 15%, 30%, 45%, 60%, 75% and 100%).  
 
-In most cases the images with 15% delay gave as good or better results than with no delay. It is also apparent how after a delay of only 30% in many cases the second part of the prompt no longer significantly alters the composition. When using artist with a very strong style such as Leonid Afremov delays of 30-50% are beneficial to prevent the desired subject being replaced by samples from their work.
+In most cases the images with 15% delay gave as good or better results than with no delay. The images are more coherent and visually interesting (the perler beads, is an example of a failure case).  
+
+It is also apparent how after a delay of only 30% in many cases the second part of the prompt no longer significantly alters the composition. When using artist with a very strong style such as Leonid Afremov delays of 30-50% are beneficial to prevent the desired subject being replaced by samples from their work.
 
 The rows correspond to 12 steps with guidance 5, 15 steps with guidance 7, and 18 steps with guidance 9. The columns are no delay, second part delayed by 15% of total steps, second part delayed by 30% of total steps, second part not used. A seed of 1000000007, the UniPCMultistepScheduler and SD 2.1 with Safe Latent Diffusion and Dynamic Thresholding were used to generate all the images.
 
