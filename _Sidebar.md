@@ -20,5 +20,5 @@
 
 ***
 
-### Recommended Settings
+### Recommendations
 1. [Anecdotes From r/StableDiffusion](https://github.com/thekitchenscientist/sd_lite/wiki/recommended)
