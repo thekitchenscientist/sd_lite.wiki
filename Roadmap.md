@@ -16,39 +16,41 @@ Delay application of styling part of prompt (until after n_step*0.15), to allow 
 Noising/image variants - provide two prompts to be weighted, switched, delayed or transitioned between (access images not possible with Explore).   
 Funhouse - flip/rotate latents at 25-75% of way through denoising for strange effects   
 Applied Safe Latent Diffusion to img2img pipe  
-Morph - Latent Walk in 5-60 steps between two prompts (DDIM only)  
+Morph - Latent Walk in 5-60 steps between two prompts (DDIM only) 
+Edit - InstructPix2Pix
+Renormalisation (reduce chance of overbaking images)  
+Pan -  Implementation of MultiDiffusion/Mixture of Diffusers with added ability to create images of any size regardless of VRAM (DDIM only)  
 
 ## In Development  
+Low VRAM settings  
+Hybrid - Multiple simultaneous prompts or only applied to part of the image   
+Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
+Better VRAM model management - currently moves previously loaded models to CPU but could run out of RAM.  
 Library of public prompts converted to wildcard format (>250,000)  
 Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
-Apply Safe Latent Diffusion to depth2img pipe (having issues with how the depth mask alters the latents)  
+
 
 ## Fixes/Improvements/Considerations
 Save date of prompt to database (date->string & string->date functions)  
 Live count of Tokens used in prompt  
+Apply Safe Latent Diffusion to depth2img pipe (having issues with how the depth mask alters the latents)  
+
+## Planned/Desired  
 CLI support for img2img and depth2img (Image URL | prompt | anti-prompt per line in text file)  
 Setting Tab to allow editing of config.py via GUI? (although it goes against the simple principle)  
 Easy way to trigger single seed per session without editing config.py?  
 Editable tables in History?  
-Better VRAM model management - currently moves previously loaded models to CPU but could run out of RAM.  
-
-## Planned/Desired  
-Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
 Embeddings support  
 Better X-Y plots that maximise exploration of potential 113+ billion variants for each prompt   
 Prompt word sweeping ($age $gender $occupation $ethnicity $style)  
 Replay session prompts with different base settings (seed, scale, strength, offset, sampler)
 
 ## Future Opportunities
-Hybrid - Multiple simultaneous prompts or only applied to part of the image
-Edit - Inpainting  
 Aesthetic gradients  
 OpenAI Whisper for Speech2Image (improved accessibility)  
-Low VRAM settings  
 Seamless textures  
 4x Upscaler  
-Match Scheduler and anti-prompts to image style (e.g. Euler A for artistic, Karras 2M++ SDE for photographic)  
-Renormalisation (reduce chance of overbaking images)  
+Match Scheduler and anti-prompts to image style (e.g. Euler A for artistic, Karras 2M++ SDE for photographic, UniPC for low VRAM)  
 Prompt simplifier  
 LEAP TI  
 LEAP LORA (if the quality/speed improves enough)   
@@ -59,7 +61,7 @@ Navigate/show the images in a graph format to see the relationships.
 
 ## Discounted
 Weighting of words in prompt (doesn't make for simple prompts)
-BLIP/Image interrogation (doesn't work as well as people think) - use GIT by Microsoft?
+BLIP/Image interrogation (doesn't work as well as people think) - use PEZ as separate tool, requires 6 GB VRAM?
 NSFW image creation capability (trying to minimise bias)  
 Face Fixing GANs (too many dependencies)  
 Upscaling RealESRGAN (too many dependencies)  
@@ -69,3 +71,4 @@ Hypernetworks
 CLIP guidance (too slow)
 Extending accepted token count beyond 75  
 Outpainting  
+Inpainting   
