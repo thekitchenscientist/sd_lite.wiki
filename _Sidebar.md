@@ -23,4 +23,5 @@
 ### Recommendations
 1. [Anecdotes from r/StableDiffusion](https://github.com/thekitchenscientist/sd_lite/wiki/recommended)  
 1. [One seed is all you need](https://github.com/thekitchenscientist/sd_lite/wiki/one-seed)  
-1. [The Power of prompt delay](https://github.com/thekitchenscientist/sd_lite/wiki/power-prompt-delay)
+1. [The Power of prompt delay](https://github.com/thekitchenscientist/sd_lite/wiki/power-prompt-delay)  
+1. [Safe Latent Diffusion -  a useful prompt nudge](https://github.com/thekitchenscientist/sd_lite/wiki/safe-latent-diffusion)
