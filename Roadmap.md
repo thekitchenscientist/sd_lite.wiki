@@ -17,15 +17,14 @@ Noising/image variants - provide two prompts to be weighted, switched, delayed o
 Funhouse - flip/rotate latents at 25-75% of way through denoising for strange effects   
 Applied Safe Latent Diffusion to img2img pipe  
 Morph - Latent Walk in 5-60 steps between two prompts (DDIM only) 
-Edit - InstructPix2Pix
 Renormalisation (reduce chance of overbaking images)  
 Pan -  Implementation of MultiDiffusion/Mixture of Diffusers with added ability to create images of any size regardless of VRAM (DDIM only)  
+Better VRAM model management - moves previously loaded models to CPU but now only two pipes.   
 
 ## In Development  
 Low VRAM settings  
 Hybrid - Multiple simultaneous prompts or only applied to part of the image   
 Refine - Stable Artist (arXiv 2212.06013) - tried once but got mis-matching tensor formatting issues  
-Better VRAM model management - currently moves previously loaded models to CPU but could run out of RAM.  
 Library of public prompts converted to wildcard format (>250,000)  
 Prompt builder (informed by data analysis of prompt grammar, toxicity, image NSFW ratings & image aesthetics)  
 
@@ -60,6 +59,7 @@ On load show 5 different images generated via randomly chosen gradient aesthetic
 Navigate/show the images in a graph format to see the relationships. 
 
 ## Discounted
+Edit - InstructPix2Pix (extra model to load and manage)
 Weighting of words in prompt (doesn't make for simple prompts)
 BLIP/Image interrogation (doesn't work as well as people think) - use PEZ as separate tool, requires 6 GB VRAM?
 NSFW image creation capability (trying to minimise bias)  
