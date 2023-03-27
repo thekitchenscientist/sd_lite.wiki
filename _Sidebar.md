@@ -26,4 +26,5 @@
 1. [The Power of prompt delay](https://github.com/thekitchenscientist/sd_lite/wiki/power-prompt-delay)  
 1. [Safe Latent Diffusion -  a useful prompt nudge](https://github.com/thekitchenscientist/sd_lite/wiki/safe-latent-diffusion)  
 1. [SEGA -  edit images using latents](https://github.com/thekitchenscientist/sd_lite/wiki/SEGA)  
-1. [MultiDiffusion - wide and skinny images](https://github.com/thekitchenscientist/sd_lite/wiki/panorama-plus)
+1. [MultiDiffusion - wide and skinny images](https://github.com/thekitchenscientist/sd_lite/wiki/panorama-plus)  
+1. [Latent Jitter - simple image variations](https://github.com/thekitchenscientist/sd_lite/wiki/latent-jitter)
