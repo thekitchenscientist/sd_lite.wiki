@@ -1,5 +1,5 @@
 # Panorama Modes
-The panorama modes work by scanning the diffusion head across the canvas rather than denoising the entire canvas in one go per step. As a result the DDIM scheduler is required, other schedulers produce black or grey images.  
+The panorama modes work by scanning the diffusion head across the canvas rather than denoising the entire canvas in one go per step. As a result the DDIM scheduler is required, other schedulers produce black or grey images.  For simplicity the denoising area is fixed to a square.
 
 ## 1. Panorama versus a big image
 Requesting a 1536x512 image directly or in panorama mode produces the same latent but they are denoised differently. The first image was denoised in one go. Notice the lack of details and repetitive structure.  
@@ -39,4 +39,62 @@ If we pad the latent canvas when it is generated to give a 1x4x65x65 latent, it 
 
 
 ## 7. Code Examples
+seed = 1000000007   
+num_inference_steps=10   
+guidance_scale = 5   
+cross_fade = 7   
+alt_mode_variants = 0   
+extras={'alt_prompt':alt_prompt,'alt_mode':alt_mode,'pan_window_size':pan_window_size,'pan_stride':pan_stride,'cross_fade':cross_fade, 'alt_mode_variants':alt_mode_variants}   
+generator = torch.Generator('cuda').manual_seed(seed)   
+out = pipe(prompt=prompt, width=width, height=height, num_inference_steps=num_inference_steps, generator=generator, num_images_per_prompt=1, guidance_scale=guidance_scale, **extras)   
 
+width=1536   
+height=512   
+prompt="唐古拉山, 水彩画"   
+alt_prompt=None   
+alt_mode="panorama"   
+pan_window_size = 512   
+pan_stride = 128 #can be as low as 64 or high as 192   
+
+width=512   
+height=1024   
+prompt="黄果树瀑布"   
+alt_prompt=None   
+alt_mode="vertorama"   
+pan_window_size = 512   
+pan_stride = 128 #can be as low as 64 or high as 192   
+
+cross_fade = [5, 10] #can be a single number from 20 to 2 or a pair of numbers as a list   
+width=2048   
+height=512   
+prompt = "拍摄"   
+alt_prompt = ["太行山","瀑布群"] #needs to be two items in the list   
+alt_mode="crossfade"   
+pan_window_size = 512   
+pan_stride = 128 #can be as low as 64 or high as 192   
+
+
+
+width=512   
+height=512   
+prompt = "雷雨, 唯美插画"   
+alt_prompt = [["太行山","太行山"],["瀑布群","灌木丛"]] #the dimensions of this list determine the dimensions of the image   
+alt_mode="stack"   
+pan_window_size = 640 #in range 640 to 720 multiples of 8   
+pan_stride = 512   
+
+
+width=512   
+height=512   
+prompt = "一棵树水彩画"   
+alt_prompt = ["春天","夏天","秋天","冬天"] #this is the list of prompts (combined with the overall prompt) to step between   
+alt_mode="walk 1" #the number after walk determines the number of intermediate images between prompts   
+pan_window_size = 512   
+pan_stride = 512   
+
+
+prompt = "一棵树水彩画, 秋天"   
+alt_prompt = None   
+alt_mode="variants"   
+alt_mode_variants = 1    
+height=width=pan_window_size=pan_stride = 512    
